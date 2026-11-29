@@ -1,0 +1,291 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333333;
+        }
+
+        header {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            color: #b3e5fc;
+            font-size: 15px;
+        }
+
+        nav {
+            background-color: #283593;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            background-color: #3f51b5;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 4px;
+            display: inline-block;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #1a237e;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 20px auto;
+        }
+
+        .box {
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            border: 1px solid #cccccc;
+        }
+
+        h2 {
+            margin-top: 0;
+            border-bottom: 2px solid #555555;
+            padding-bottom: 5px;
+            font-size: 20px;
+        }
+
+        .bg-green-1 {
+            background-color: #f4fbf7;
+            border-color: #c8e6c9;
+        }
+
+        .bg-green-1 h2 {
+            color: #2e7d32;
+            border-color: #a5d6a7;
+        }
+
+        .bg-green-2 {
+            background-color: #f6fbf0;
+            border-color: #dbedc8;
+        }
+
+        .bg-green-2 h2 {
+            color: #33691e;
+            border-color: #c5e1a5;
+        }
+
+        .bg-red-1 {
+            background-color: #fff5f5;
+            border-color: #ffcdd2;
+        }
+
+        .bg-red-1 h2 {
+            color: #c62828;
+            border-color: #ef9a9a;
+        }
+
+        .bg-red-2 {
+            background-color: #fff0f0;
+            border-color: #ff8a80;
+        }
+
+        .bg-red-2 h2 {
+            color: #b71c1c;
+            border-color: #ff8a80;
+        }
+
+        .bg-blue-1 {
+            background-color: #f0f7ff;
+            border-color: #bbdefb;
+        }
+
+        .bg-blue-1 h2 {
+            color: #1565c0;
+            border-color: #90caf9;
+        }
+
+        .bg-blue-2 {
+            background-color: #edf4fc;
+            border-color: #90caf9;
+        }
+
+        .bg-blue-2 h2 {
+            color: #0d47a1;
+            border-color: #64b5f6;
+        }
+
+        .bg-purple-blue {
+            background-color: #f3f0fc;
+            border-color: #d1c4e9;
+        }
+
+        .bg-purple-blue h2 {
+            color: #4a148c;
+            border-color: #b388ff;
+        }
+
+        .dash-card {
+            display: inline-block;
+            width: 28%;
+            background-color: #ffffff;
+            border: 1px solid #3f51b5;
+            padding: 15px;
+            margin: 1%;
+            text-align: center;
+            border-radius: 5px;
+            vertical-align: top;
+            box-sizing: border-box;
+        }
+
+        .dash-card h3 {
+            margin: 0;
+            font-size: 26px;
+            color: #1a237e;
+        }
+
+        .dash-card p {
+            margin: 5px 0 0 0;
+            font-size: 13px;
+            font-weight: bold;
+            color: #555555;
+        }
+
+        .card {
+            display: inline-block;
+            width: 29%;
+            background-color: #ffffff;
+            border: 1px solid #bbbbbb;
+            padding: 12px;
+            margin: 1.5%;
+            border-radius: 6px;
+            vertical-align: top;
+            box-sizing: border-box;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 16px;
+            color: #1a237e;
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 5px;
+        }
+
+        .card p {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+
+        .farmer-profile {
+            background-color: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .profile-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #2e7d32;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .profile-info h3 {
+            margin: 0 0 8px 0;
+            color: #1a237e;
+            font-size: 22px;
+        }
+
+        .profile-info p {
+            margin: 4px 0;
+            font-size: 14px;
+        }
+
+        form {
+            margin-bottom: 15px;
+        }
+
+        input, select, button {
+            padding: 8px;
+            margin: 5px 0;
+            width: 98%;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #3f51b5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #1a237e;
+        }
+
+        .error-msg {
+            color: #d32f2f;
+            font-weight: bold;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .success-msg {
+            color: #2e7d32;
+            font-weight: bold;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            background-color: #ffffff;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 8px;
+            text-align: left;
+            font-size: 13px;
+        }
+
+        th {
+            background-color: #e8eaf6;
+            color: #1a237e;
+        }
+
+        footer {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
